@@ -38,11 +38,11 @@ Companion repo: [LEETCODE_DSA](https://github.com/yashvardhansingh442-dev/LEETCO
 
 ```
 CODEFORCES_CP/
-├── templates/          # Starter template with fast IO
+├── templates/          # template.py (fast IO) + problem_README.md
 ├── contests/
 │   └── <year>/<round>/ # Live contest solutions (A.py, B.py, ...)
 ├── practice/
-│   └── <rating>/       # Problemset solves grouped by difficulty rating
+│   └── <rating>/<id>-<name>/  # solution.py + README.md, grouped by rating
 ├── topics/             # Patterns & notes per topic (dp, graphs, ...)
 ├── scripts/
 │   ├── new.py          # Scaffold a new solution file
@@ -64,7 +64,7 @@ CODEFORCES_CP/
 
 1. **Scaffold** a solution file:
    ```bash
-   python scripts/new.py practice 1850B ten_words_of_wisdom 800
+   python scripts/new.py practice 1850B ten-words-of-wisdom 800
    ```
 2. **Solve** it and test against the samples.
 3. **Submit** on Codeforces using **PyPy 3** (much faster than CPython).
